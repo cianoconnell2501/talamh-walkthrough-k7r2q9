@@ -1,0 +1,348 @@
+{
+  "gain": 5.5,
+  "rooms": [
+    {
+      "id": "Hall",
+      "level": 0,
+      "luminance": 0.11805,
+      "doors": [
+        "Sitting room",
+        "Study",
+        "Kitchen lobby"
+      ]
+    },
+    {
+      "id": "Kitchen / Dining",
+      "level": 0,
+      "luminance": 0.09412,
+      "doors": [
+        "Kitchen lobby",
+        "Pantry",
+        "Utility"
+      ]
+    },
+    {
+      "id": "Sitting Room",
+      "level": 0,
+      "luminance": 0.04435,
+      "doors": [
+        "Sitting room"
+      ]
+    },
+    {
+      "id": "Living Room",
+      "level": 0,
+      "luminance": 0.05752,
+      "doors": []
+    },
+    {
+      "id": "Study",
+      "level": 0,
+      "luminance": 0.08381,
+      "doors": [
+        "Study"
+      ]
+    },
+    {
+      "id": "Utility",
+      "level": 0,
+      "luminance": 0.04213,
+      "doors": [
+        "Utility",
+        "Ground-floor WC"
+      ]
+    },
+    {
+      "id": "Plant Room",
+      "level": 0,
+      "luminance": 0.07825,
+      "doors": []
+    },
+    {
+      "id": "Pantry",
+      "level": 0,
+      "luminance": 0.02598,
+      "doors": [
+        "Pantry"
+      ]
+    },
+    {
+      "id": "WC",
+      "level": 0,
+      "luminance": 0.07888,
+      "doors": [
+        "Ground-floor WC"
+      ]
+    },
+    {
+      "id": "Landing",
+      "level": 1,
+      "luminance": 0.10389,
+      "doors": [
+        "Master bedroom",
+        "Linen cupboard",
+        "First-floor bathroom",
+        "Bedroom 4",
+        "Bedroom 3",
+        "First-floor plant room"
+      ]
+    },
+    {
+      "id": "Dressing Lobby",
+      "level": 1,
+      "luminance": 0.10719,
+      "doors": [
+        "Walk-in wardrobe",
+        "Master dressing lobby",
+        "Master en suite"
+      ]
+    },
+    {
+      "id": "Walk-in Wardrobe",
+      "level": 1,
+      "luminance": 0.0169,
+      "doors": [
+        "Walk-in wardrobe"
+      ]
+    },
+    {
+      "id": "Linen Cupboard",
+      "level": 1,
+      "luminance": 0.07584,
+      "doors": [
+        "Linen cupboard"
+      ]
+    },
+    {
+      "id": "First-floor Plant Room",
+      "level": 1,
+      "luminance": 0.07594,
+      "doors": [
+        "First-floor plant room"
+      ]
+    },
+    {
+      "id": "Master Bedroom",
+      "level": 1,
+      "luminance": 0.05927,
+      "doors": [
+        "Master bedroom",
+        "Master dressing lobby"
+      ]
+    },
+    {
+      "id": "Bedroom 3",
+      "level": 1,
+      "luminance": 0.05004,
+      "doors": [
+        "Bedroom 3"
+      ]
+    },
+    {
+      "id": "Bedroom 4",
+      "level": 1,
+      "luminance": 0.05659,
+      "doors": [
+        "Bedroom 4"
+      ]
+    },
+    {
+      "id": "En Suite",
+      "level": 1,
+      "luminance": 0.04921,
+      "doors": [
+        "Master en suite"
+      ]
+    },
+    {
+      "id": "Bathroom",
+      "level": 1,
+      "luminance": 0.06595,
+      "doors": [
+        "First-floor bathroom"
+      ]
+    }
+  ],
+  "doorSides": {
+    "Sitting room": [
+      {
+        "room": "Sitting Room",
+        "x": 4.69,
+        "z": -1.065
+      },
+      {
+        "room": "Hall",
+        "x": 5.21,
+        "z": -1.065
+      }
+    ],
+    "Study": [
+      {
+        "room": "Hall",
+        "x": 7.19,
+        "z": -3.765
+      },
+      {
+        "room": "Study",
+        "x": 7.71,
+        "z": -3.765
+      }
+    ],
+    "Kitchen lobby": [
+      {
+        "room": "Hall",
+        "x": 5.549999999999999,
+        "z": -4.1625000000000005
+      },
+      {
+        "room": "Kitchen / Dining",
+        "x": 5.549999999999999,
+        "z": -4.6825
+      }
+    ],
+    "Pantry": [
+      {
+        "room": "Pantry",
+        "x": 8.51,
+        "z": -5.6049999999999995
+      },
+      {
+        "room": "Kitchen / Dining",
+        "x": 7.99,
+        "z": -5.6049999999999995
+      }
+    ],
+    "Utility": [
+      {
+        "room": "Kitchen / Dining",
+        "x": 7.99,
+        "z": -8.479999999999999
+      },
+      {
+        "room": "Utility",
+        "x": 8.51,
+        "z": -8.479999999999999
+      }
+    ],
+    "Ground-floor WC": [
+      {
+        "room": "WC",
+        "x": 10.05,
+        "z": -6.42
+      },
+      {
+        "room": "Utility",
+        "x": 10.05,
+        "z": -6.9399999999999995
+      }
+    ],
+    "Master bedroom": [
+      {
+        "room": "Landing",
+        "x": 5.21,
+        "z": -5.1875
+      },
+      {
+        "room": "Master Bedroom",
+        "x": 4.69,
+        "z": -5.1875
+      }
+    ],
+    "Walk-in wardrobe": [
+      {
+        "room": "Walk-in Wardrobe",
+        "x": 4.35,
+        "z": -2.6050000000000004
+      },
+      {
+        "room": "Dressing Lobby",
+        "x": 4.35,
+        "z": -3.125
+      }
+    ],
+    "Master dressing lobby": [
+      {
+        "room": "Dressing Lobby",
+        "x": 4.35,
+        "z": -4.2700000000000005
+      },
+      {
+        "room": "Master Bedroom",
+        "x": 4.35,
+        "z": -4.79
+      }
+    ],
+    "Master en suite": [
+      {
+        "room": "En Suite",
+        "x": 3.3899999999999997,
+        "z": -3.465
+      },
+      {
+        "room": "Dressing Lobby",
+        "x": 3.91,
+        "z": -3.465
+      }
+    ],
+    "Linen cupboard": [
+      {
+        "room": "Landing",
+        "x": 5.487,
+        "z": -5.585
+      },
+      {
+        "room": "Linen Cupboard",
+        "x": 5.487,
+        "z": -6.1049999999999995
+      }
+    ],
+    "First-floor bathroom": [
+      {
+        "room": "Bathroom",
+        "x": 6.65,
+        "z": -6.1049999999999995
+      },
+      {
+        "room": "Landing",
+        "x": 6.65,
+        "z": -5.585
+      }
+    ],
+    "Bedroom 4": [
+      {
+        "room": "Landing",
+        "x": 7.85,
+        "z": -5.585
+      },
+      {
+        "room": "Bedroom 4",
+        "x": 7.85,
+        "z": -6.1049999999999995
+      }
+    ],
+    "Bedroom 3": [
+      {
+        "room": "Landing",
+        "x": 8.049999999999999,
+        "z": -4.505
+      },
+      {
+        "room": "Bedroom 3",
+        "x": 8.049999999999999,
+        "z": -3.9850000000000003
+      }
+    ],
+    "First-floor plant room": [
+      {
+        "room": "Landing",
+        "x": 8.39,
+        "z": -4.845000000000001
+      },
+      {
+        "room": "First-floor Plant Room",
+        "x": 8.91,
+        "z": -4.845000000000001
+      }
+    ]
+  }
+}

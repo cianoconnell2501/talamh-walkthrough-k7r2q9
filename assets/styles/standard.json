@@ -1,0 +1,606 @@
+{
+  "id": "standard",
+  "label": "Standard",
+  "swatches": [
+    "#b99269",
+    "#f2eee6",
+    "#e9e5db"
+  ],
+  "lightMapIntensity": 0.72,
+  "materials": {
+    "plaster": {
+      "color": "#f2eee6",
+      "roughness": 0.9,
+      "texture": "plaster",
+      "size": [
+        1.2,
+        1.2
+      ],
+      "normal": 0.17
+    },
+    "ceiling": {
+      "color": "#f2f0ec",
+      "roughness": 0.91,
+      "texture": "plaster",
+      "size": [
+        1.2,
+        1.2
+      ],
+      "normal": 0.045
+    },
+    "trim": {
+      "color": "#e9e5db",
+      "roughness": 0.59,
+      "texture": null,
+      "size": [
+        1,
+        1
+      ],
+      "normal": 0
+    },
+    "leaf": {
+      "color": "#e2dbce",
+      "roughness": 0.54,
+      "texture": null,
+      "size": [
+        1,
+        1
+      ],
+      "normal": 0
+    },
+    "flooring": {
+      "color": "#ffffff",
+      "roughness": 0.56,
+      "texture": "floor",
+      "size": [
+        1.64,
+        2.95
+      ],
+      "normal": 0.39
+    },
+    "tile": {
+      "color": "#f2eee6",
+      "roughness": 0.33,
+      "texture": "tile",
+      "size": [
+        0.6,
+        0.6
+      ],
+      "normal": 0.44
+    },
+    "steel": {
+      "color": "#d9dede",
+      "roughness": 0.28,
+      "metalness": 1,
+      "texture": null,
+      "size": [
+        1,
+        1
+      ],
+      "normal": 0
+    },
+    "brass": {
+      "color": "#b99762",
+      "roughness": 0.32,
+      "metalness": 1,
+      "texture": null,
+      "size": [
+        1,
+        1
+      ],
+      "normal": 0
+    },
+    "railOak": {
+      "color": "#b39772",
+      "roughness": 0.47,
+      "texture": "veneer",
+      "size": [
+        0.62,
+        1.55
+      ],
+      "normal": 0.33
+    },
+    "railIron": {
+      "color": "#454947",
+      "roughness": 0.31,
+      "metalness": 1,
+      "texture": null,
+      "size": [
+        1,
+        1
+      ],
+      "normal": 0
+    },
+    "riser": {
+      "color": "#e9e5db",
+      "roughness": 0.62,
+      "texture": null,
+      "size": [
+        1,
+        1
+      ],
+      "normal": 0
+    },
+    "hearth": {
+      "color": "#615b53",
+      "roughness": 0.93,
+      "texture": null,
+      "size": [
+        1,
+        1
+      ],
+      "normal": 0
+    },
+    "oak": {
+      "color": "#bf9a70",
+      "roughness": 0.52,
+      "texture": "veneer",
+      "size": [
+        0.62,
+        1.55
+      ],
+      "normal": 0.34
+    },
+    "walnut": {
+      "color": "#8e6e4a",
+      "roughness": 0.53,
+      "texture": "veneer",
+      "size": [
+        0.7,
+        1.6
+      ],
+      "normal": 0.34
+    },
+    "charcoal": {
+      "color": "#383c38",
+      "roughness": 0.46,
+      "metalness": 0.27,
+      "texture": null,
+      "size": [
+        1,
+        1
+      ],
+      "normal": 0
+    },
+    "ivory": {
+      "color": "#eee9df",
+      "roughness": 0.72,
+      "texture": null,
+      "size": [
+        1,
+        1
+      ],
+      "normal": 0
+    },
+    "quartz": {
+      "color": "#f4eee2",
+      "roughness": 0.26,
+      "texture": "quartz",
+      "size": [
+        0.48,
+        0.48
+      ],
+      "normal": 0.12
+    },
+    "white": {
+      "color": "#f7f6ef",
+      "roughness": 0.24,
+      "texture": null,
+      "size": [
+        1,
+        1
+      ],
+      "normal": 0
+    },
+    "pale": {
+      "texture": "cloth",
+      "size": [
+        0.25,
+        0.25
+      ],
+      "roughness": 0.86,
+      "normal": 0.55,
+      "sheen": 0.78,
+      "sheenRoughness": 0.6,
+      "physical": true,
+      "color": "#e6dbca"
+    },
+    "linen": {
+      "texture": "cloth",
+      "size": [
+        0.25,
+        0.25
+      ],
+      "roughness": 0.86,
+      "normal": 0.55,
+      "sheen": 0.78,
+      "sheenRoughness": 0.6,
+      "physical": true,
+      "color": "#f2e9db"
+    },
+    "soft": {
+      "texture": "cloth",
+      "size": [
+        0.25,
+        0.25
+      ],
+      "roughness": 0.86,
+      "normal": 0.55,
+      "sheen": 0.78,
+      "sheenRoughness": 0.6,
+      "physical": true,
+      "color": "#c2b39e"
+    },
+    "sage": {
+      "texture": "cloth",
+      "size": [
+        0.25,
+        0.25
+      ],
+      "roughness": 0.86,
+      "normal": 0.55,
+      "sheen": 0.78,
+      "sheenRoughness": 0.6,
+      "physical": true,
+      "color": "#84917c"
+    },
+    "blue": {
+      "texture": "cloth",
+      "size": [
+        0.25,
+        0.25
+      ],
+      "roughness": 0.86,
+      "normal": 0.55,
+      "sheen": 0.78,
+      "sheenRoughness": 0.6,
+      "physical": true,
+      "color": "#80939e"
+    },
+    "dark": {
+      "texture": "cloth",
+      "size": [
+        0.25,
+        0.25
+      ],
+      "roughness": 0.86,
+      "normal": 0.55,
+      "sheen": 0.78,
+      "sheenRoughness": 0.6,
+      "physical": true,
+      "color": "#797366"
+    },
+    "leather": {
+      "color": "#a27d58",
+      "roughness": 0.58,
+      "texture": "cloth",
+      "size": [
+        0.24,
+        0.24
+      ],
+      "normal": 0.09
+    },
+    "stoveGlass": {
+      "color": "#312f2d",
+      "roughness": 0.2,
+      "texture": null,
+      "size": [
+        1,
+        1
+      ],
+      "normal": 0
+    },
+    "display": {
+      "color": "#415157",
+      "roughness": 0.27,
+      "texture": null,
+      "size": [
+        1,
+        1
+      ],
+      "normal": 0
+    },
+    "enamel": {
+      "color": "#4f5350",
+      "roughness": 0.27,
+      "metalness": 1,
+      "texture": null,
+      "size": [
+        1,
+        1
+      ],
+      "normal": 0
+    },
+    "blackGlass": {
+      "color": "#273234",
+      "roughness": 0.2,
+      "metalness": 0.32,
+      "texture": null,
+      "size": [
+        1,
+        1
+      ],
+      "normal": 0
+    },
+    "applianceWhite": {
+      "color": "#e8e8e4",
+      "roughness": 0.34,
+      "texture": null,
+      "size": [
+        1,
+        1
+      ],
+      "normal": 0
+    },
+    "glazing": {
+      "color": "#cae1dc",
+      "roughness": 0.08,
+      "transparent": true,
+      "opacity": 0.22,
+      "physical": true,
+      "texture": null,
+      "size": [
+        1,
+        1
+      ],
+      "normal": 0
+    },
+    "railGlass": {
+      "color": "#d0e4df",
+      "roughness": 0.09,
+      "transparent": true,
+      "opacity": 0.28,
+      "physical": true,
+      "texture": null,
+      "size": [
+        1,
+        1
+      ],
+      "normal": 0
+    },
+    "receptionWall": {
+      "color": "#f2eee6",
+      "roughness": 0.9,
+      "texture": "plaster",
+      "size": [
+        1.2,
+        1.2
+      ],
+      "normal": 0.17
+    },
+    "receptionFloor": {
+      "color": "#ffffff",
+      "roughness": 0.56,
+      "texture": "floor",
+      "size": [
+        1.64,
+        2.95
+      ],
+      "normal": 0.39
+    },
+    "bedroomFloor": {
+      "color": "#ffffff",
+      "roughness": 0.56,
+      "texture": "floor",
+      "size": [
+        1.64,
+        2.95
+      ],
+      "normal": 0.39
+    },
+    "kitchenFloor": {
+      "color": "#f2eee6",
+      "roughness": 0.33,
+      "texture": "tile",
+      "size": [
+        0.6,
+        0.6
+      ],
+      "normal": 0.44
+    },
+    "hallFloor": {
+      "color": "#f2eee6",
+      "roughness": 0.33,
+      "texture": "tile",
+      "size": [
+        0.6,
+        0.6
+      ],
+      "normal": 0.44
+    },
+    "bathFloor": {
+      "color": "#f2eee6",
+      "roughness": 0.33,
+      "texture": "tile",
+      "size": [
+        0.6,
+        0.6
+      ],
+      "normal": 0.44
+    },
+    "bathTileWall": {
+      "color": "#f2eee6",
+      "roughness": 0.33,
+      "texture": "tile",
+      "size": [
+        0.6,
+        0.6
+      ],
+      "normal": 0.44
+    },
+    "cabinet": {
+      "color": "#eee9df",
+      "roughness": 0.72,
+      "texture": null,
+      "size": [
+        1,
+        1
+      ],
+      "normal": 0
+    },
+    "cabinetHandle": {
+      "color": "#b99762",
+      "roughness": 0.32,
+      "metalness": 1,
+      "texture": null,
+      "size": [
+        1,
+        1
+      ],
+      "normal": 0
+    },
+    "doorHardware": {
+      "color": "#d9dede",
+      "roughness": 0.28,
+      "metalness": 1,
+      "texture": null,
+      "size": [
+        1,
+        1
+      ],
+      "normal": 0
+    },
+    "bathMetal": {
+      "color": "#d9dede",
+      "roughness": 0.28,
+      "metalness": 1,
+      "texture": null,
+      "size": [
+        1,
+        1
+      ],
+      "normal": 0
+    },
+    "curtainTextile": {
+      "texture": "cloth",
+      "size": [
+        0.25,
+        0.25
+      ],
+      "roughness": 0.86,
+      "normal": 0.55,
+      "sheen": 0.78,
+      "sheenRoughness": 0.6,
+      "physical": true,
+      "color": "#f2e9db"
+    },
+    "rugFabric": {
+      "texture": "cloth",
+      "size": [
+        0.25,
+        0.25
+      ],
+      "roughness": 0.86,
+      "normal": 0.55,
+      "sheen": 0.78,
+      "sheenRoughness": 0.6,
+      "physical": true,
+      "color": "#c2b39e"
+    },
+    "sofaFabric": {
+      "texture": "cloth",
+      "size": [
+        0.25,
+        0.25
+      ],
+      "roughness": 0.86,
+      "normal": 0.55,
+      "sheen": 0.78,
+      "sheenRoughness": 0.6,
+      "physical": true,
+      "color": "#c2b39e"
+    },
+    "cabinetWood": {
+      "color": "#bf9a70",
+      "roughness": 0.52,
+      "texture": "veneer",
+      "size": [
+        0.62,
+        1.55
+      ],
+      "normal": 0.34
+    },
+    "architrave": {
+      "color": "#e9e5db",
+      "roughness": 0.59,
+      "texture": null,
+      "size": [
+        1,
+        1
+      ],
+      "normal": 0
+    },
+    "skirting": {
+      "color": "#e9e5db",
+      "roughness": 0.59,
+      "texture": null,
+      "size": [
+        1,
+        1
+      ],
+      "normal": 0
+    }
+  },
+  "textureMaxSize": {
+    "parquet": 1024,
+    "quarry": 1024,
+    "metro": 1024,
+    "flagstone": 1024,
+    "checkstone": 1024,
+    "wool-check": 1024,
+    "woven-stripe": 1024,
+    "carpet": 1024,
+    "marble": 1024
+  },
+  "meshes": {
+    "door": "standard",
+    "skirting": "square",
+    "architrave": "square",
+    "cabinet": "raised",
+    "handle": "lever",
+    "sanitaryware": "close-coupled",
+    "furniture": "classic",
+    "window": "roman",
+    "fittings": "standard",
+    "coving": "none",
+    "sink": "inset"
+  },
+  "fittings": {
+    "metal": "#90877b",
+    "shade": "#e6dbc5",
+    "cable": "#444943",
+    "profile": "standard"
+  },
+  "joinery": {
+    "skirtHeight": 0.1,
+    "skirtProjection": 0.014,
+    "panelBead": 0.016,
+    "doorPanelRows": [
+      1,
+      1
+    ],
+    "panelsAcross": 1,
+    "casingWidth": 0.065,
+    "curtainDrop": 0.3,
+    "curtainWidth": 0.09
+  },
+  "furniture": {
+    "bodyHeight": 1,
+    "arm": 0.115,
+    "seatRatio": 1,
+    "tufts": 0,
+    "skirt": false
+  },
+  "sanitary": {
+    "tap": "lever",
+    "tub": "plain",
+    "basin": "wall",
+    "cistern": "exposed"
+  },
+  "windowByRoom": {
+    "bathroom": "roman",
+    "service": "roman",
+    "kitchen": "roman",
+    "lobby": "roman"
+  }
+}
